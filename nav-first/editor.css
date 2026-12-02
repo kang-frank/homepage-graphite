@@ -1,0 +1,145 @@
+.nav-edit-tools[hidden], .card-edit[hidden], .nav-edit-dialog [hidden]{display:none!important}
+.nav-edit-tools{order:3;display:flex;gap:3px;margin-left:6px;align-items:center;flex:none}
+.nav-edit-tools button,.card-edit{border:1px solid transparent;border-radius:8px;background:transparent;color:#cbd7e7;min-width:38px;min-height:38px;font-size:19px;line-height:1}
+.nav-edit-tools button:hover,.nav-edit-tools [aria-pressed=true],.card-edit:hover{background:#56698550;border-color:#ffffff35;color:#fff}
+.graphite-preview #layout-groups .card-edit{position:absolute;right:3px;top:3px;z-index:2;background:#192536;border-color:#ffffff35}
+.graphite-preview #layout-groups .card-add button{background:#0c152ab0;border:1px dashed #a1b4ce88;border-radius:9px;width:100%;height:100%;min-height:46px;color:#d9e6fa;font-size:13px}
+@media(max-width:639px){.nav-edit-tools{margin-left:auto;gap:0}.nav-edit-tools button{min-width:33px;min-height:40px}.graphite-preview .graphite-header>.graphite-resources{width:auto!important;min-width:0;flex:1!important}.graphite-preview .graphite-resources .meter-label{gap:1px}.graphite-preview .graphite-resources .pr-1{display:none}}
+.nav-edit-dialog{width:min(460px,calc(100vw - 24px));max-height:90dvh;overflow:auto;padding:20px;border:1px solid #62799577;border-radius:15px;background:#172234;color:#f0f5fc;box-shadow:0 16px 64px #0009}
+.nav-edit-dialog::backdrop{background:#0009}
+.nav-edit-dialog h2{margin:0 0 14px;font-size:19px}
+.nav-edit-dialog label{display:grid;gap:5px;margin:9px 0;font-size:13px;color:#cfddf1}
+.nav-edit-dialog input,.nav-edit-dialog select{min-width:0;width:100%;background:#0e1726;border:1px solid #53667e;border-radius:7px;padding:8px;color:#f0f5fc;font:inherit}
+.nav-edit-dialog footer{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+.nav-edit-dialog footer button{padding:8px 12px;background:#24344b;border:1px solid #62799577;border-radius:7px}
+.nav-edit-dialog footer button[type=submit]{background:#36577d}
+.nav-edit-dialog footer button:disabled{opacity:.45;cursor:default}
+.nav-edit-dialog [data-delete],.nav-edit-dialog [data-reset]{margin-right:auto}
+.nav-edit-dialog [data-delete]{color:#ffc1c1}
+.nav-edit-dialog [role=status]{min-height:1.25em;color:#ffd2a8;font-size:13px}
+.card-image-preview{width:44px;height:44px;object-fit:contain;border-radius:9px;background:#e8eaf0}
+.wall-preview{aspect-ratio:2/1;background-position:center 42%;background-size:cover;border-radius:9px;border:1px solid #ffffff28}
+.graphite-preview #layout-groups .card-grip[hidden]{display:none!important}
+/* Keep the card artwork and reserve a separate column for editing controls. */
+.graphite-preview.editing-cards #layout-groups .service-title.service-title-text {
+  padding-right: 30px !important;
+}
+.graphite-preview #layout-groups .card-edit,
+.graphite-preview #layout-groups .card-grip {
+  position: absolute;
+  right: 2px;
+  z-index: 2;
+  width: 24px;
+  height: 22px;
+  min-width: 0;
+  min-height: 0;
+  padding: 0;
+  border: 1px solid #ffffff35;
+  border-radius: 5px;
+  background: #192536;
+  color: #cbd7e7;
+  font-size: 15px;
+}
+.graphite-preview #layout-groups .card-edit { top: 0; }
+.graphite-preview #layout-groups .card-grip {
+  bottom: 0;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.graphite-preview #layout-groups .card-grip:active { cursor: grabbing; }
+.graphite-preview #layout-groups .card-dragging{opacity:.42}
+.graphite-preview #layout-groups .drop-before,.graphite-preview #layout-groups .drop-after{box-shadow:-3px 0 #83c7ff;border-radius:5px}
+.graphite-preview #layout-groups .drop-after{box-shadow:3px 0 #83c7ff}
+.graphite-preview #layout-groups .drop-end button{border-color:#83c7ff;background:#254466}
+.card-drag-ghost,.move-status:not(:empty){position:fixed;z-index:20;padding:8px 12px;border-radius:8px;background:#213550;color:#fff;border:1px solid #638bb7}
+.card-drag-ghost{left:0;top:0;pointer-events:none;max-width:180px}
+.move-status:not(:empty){bottom:16px;left:50%;transform:translateX(-50%);max-width:90vw}
+.group-filters[hidden]{display:none!important}
+.graphite-preview .container.graphite-shell > .group-filters {
+  order: 3;
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  padding: 5px 2px 7px;
+  margin: 0 0 8px;
+  scrollbar-width: thin;
+  scrollbar-color: #ffffff36 transparent;
+}
+.group-filters button {
+  flex: none;
+  min-height: 38px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #cbd3df;
+  white-space: nowrap;
+  font-size: 13px;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+.group-filters button:hover {
+  background: #f0f4ff14;
+  color: #fff;
+}
+.group-filters button[aria-pressed="true"] {
+  background: #e6efff24;
+  color: #fff;
+}
+.group-filters #new-group {
+  margin-inline-start: 4px;
+  color: #bbc6d6;
+}
+.group-filters button:focus-visible {
+  outline: 1px solid #d3e6fc;
+  outline-offset: -2px;
+}
+.group-filters button.drop-group {
+  background: #a3cafa38;
+  box-shadow: inset 0 0 0 1px #a3cafa9e;
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .group-filters button { transition: none; }
+}
+.graphite-preview #layout-groups.group-grid{order:4!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px!important;padding:0 0 18px!important}
+.graphite-preview #layout-groups.group-grid .services-group,
+.graphite-preview #layout-groups.group-grid .services-list{display:contents!important}
+.graphite-preview #layout-groups.group-grid .services-group[hidden],
+.graphite-preview #layout-groups.group-grid .card-add[hidden]{display:none!important}
+@media(max-width:639px){.graphite-preview #layout-groups.group-grid{gap:6px!important}.group-filters button{min-height:44px;font-size:12px;padding:0 11px}}
+@media(max-width:359px){.graphite-preview #layout-groups.group-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.graphite-preview .graphite-resources .meter-label .pr-1 {
+  font-size: 12px;
+}
+
+/* Raise the separator within the header without shifting the search field. */
+.graphite-preview .graphite-header {
+  border-bottom-color: transparent;
+}
+.graphite-preview .graphite-header::after {
+  content: '';
+  position: absolute;
+  inset-inline: 0;
+  bottom: 6px;
+  height: 1px;
+  background: var(--line);
+  pointer-events: none;
+}
+.graphite-preview form.graphite-search input:focus {
+  outline: none;
+  box-shadow: 0 0 0 1px #9bc6f028 !important;
+}
+.group-filters button[aria-pressed="true"]:not(.drop-group) {
+  background: #e6efff14;
+  box-shadow: inset 0 0 0 1px #e6efff28;
+}
+.group-filters #delete-group{color:#efb9b9}
+.group-filters #delete-group:disabled{opacity:.45;cursor:default}
+.nav-edit-dialog footer .delete-group-submit{background:#71363e;border-color:#b7777c}

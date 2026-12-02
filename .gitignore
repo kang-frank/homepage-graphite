@@ -1,0 +1,6 @@
+.DS_Store
+config/logs/*
+!config/logs/.gitkeep
+config/*.bak*
+*.log
+.env

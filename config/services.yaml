@@ -1,0 +1,100 @@
+- AI 对话:
+    - ChatGPT:
+        href: https://chatgpt.com
+        description: OpenAI 对话助手
+        icon: /icons/openai.svg
+    - Claude:
+        href: https://claude.ai
+        description: Anthropic AI 助手
+        icon: /icons/claude.svg
+    - Gemini:
+        href: https://gemini.google.com
+        description: Google AI 助手
+        icon: /icons/gemini.svg
+    - DeepSeek:
+        href: https://chat.deepseek.com
+        description: 深度求索 AI
+        icon: /icons/deepseek.svg
+    - Grok:
+        href: https://grok.com
+        description: xAI 对话助手
+        icon: /icons/grok.svg
+    - Kimi:
+        href: https://kimi.moonshot.cn
+        description: 月之暗面长文本助手
+        icon: /icons/kimi.svg
+- 搜索与资讯:
+    - Google:
+        href: https://www.google.com
+        description: 谷歌搜索
+        icon: /icons/google.svg
+    - 百度:
+        href: https://www.baidu.com
+        description: 百度搜索
+        icon: /icons/baidu.svg
+    - Bing:
+        href: https://www.bing.com
+        description: 微软必应搜索
+        icon: /icons/bing.svg
+    - Perplexity:
+        href: https://www.perplexity.ai
+        description: AI 联网搜索
+        icon: /icons/perplexity.svg
+    - 维基百科:
+        href: https://zh.wikipedia.org
+        description: 自由的百科全书
+        icon: /icons/wikipedia.svg
+    - 知乎:
+        href: https://www.zhihu.com
+        description: 中文问答社区
+        icon: /icons/zhihu.svg
+- 开发与效率:
+    - GitHub:
+        href: https://github.com
+        description: 代码托管与开源社区
+        icon: /icons/github.svg
+    - Cloudflare:
+        href: https://dash.cloudflare.com
+        description: DNS 与边缘网络控制台
+        icon: /icons/cloudflare.svg
+    - Vercel:
+        href: https://vercel.com
+        description: 前端部署与托管平台
+        icon: /icons/vercel.svg
+    - Notion:
+        href: https://www.notion.so
+        description: 文档与知识库协作
+        icon: /icons/notion.svg
+    - DeepL:
+        href: https://www.deepl.com
+        description: 高精度多语言翻译
+        icon: /icons/deepl.svg
+    - IT-Tools:
+        href: https://it-tools.tech
+        description: 开发者在线工具箱
+        icon: /icons/it-tools.svg
+- 影音与社区:
+    - YouTube:
+        href: https://www.youtube.com
+        description: 全球视频平台
+        icon: /icons/youtube.svg
+    - Bilibili:
+        href: https://www.bilibili.com
+        description: 哔哩哔哩弹幕视频
+        icon: /icons/bilibili.svg
+    - X:
+        href: https://x.com
+        description: 实时资讯与社交
+        icon: /icons/x.svg
+    - Reddit:
+        href: https://www.reddit.com
+        description: 兴趣讨论社区
+        icon: /icons/reddit.svg
+    - Spotify:
+        href: https://open.spotify.com
+        description: 在线音乐流媒体
+        icon: /icons/spotify.svg
+    - 少数派:
+        href: https://sspai.com
+        description: 数字生活与效率媒体
+        icon: /icons/sspai.svg

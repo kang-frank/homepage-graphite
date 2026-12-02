@@ -1,0 +1,43 @@
+<dialog id="card-dialog" class="nav-edit-dialog" aria-labelledby="card-heading">
+ <form>
+  <h2 id="card-heading">编辑卡片</h2>
+  <label>网址<input name="href" required inputmode="url" placeholder="https://example.com"></label>
+  <label>名称<input name="label" maxlength="80" placeholder="留空使用网站域名"></label>
+  <label>分组<select name="group" required></select></label>
+  <label>描述<input name="description" maxlength="150"></label>
+  <label>卡片图片<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" name="image"></label>
+  <img class="card-image-preview" alt="卡片图片预览" hidden>
+  <p role="status"></p>
+  <footer><button type="button" data-delete>删除卡片</button><button type="button" data-close>取消</button><button type="submit">保存</button></footer>
+ </form>
+</dialog>
+<dialog id="background-dialog" class="nav-edit-dialog" aria-labelledby="background-heading">
+ <form>
+  <h2 id="background-heading">更换背景</h2>
+  <label>选择图片<input type="file" accept="image/jpeg,image/png,image/webp,image/avif" name="image"></label>
+  <div class="wall-preview" aria-label="背景预览"></div>
+  <p role="status"></p>
+  <footer><button type="button" data-reset>恢复默认</button><button type="button" data-close>取消</button><button type="submit" disabled>应用</button></footer>
+ </form>
+</dialog>
+<dialog id="group-dialog" class="nav-edit-dialog" aria-labelledby="group-heading">
+ <form>
+  <h2 id="group-heading">新建分组</h2>
+  <label>分组名称<input name="name" maxlength="24" required autofocus></label>
+  <p role="status"></p>
+  <footer><button type="button" data-close>取消</button><button type="submit">保存</button></footer>
+ </form>
+</dialog>
+<dialog id="delete-group-dialog" class="nav-edit-dialog" aria-labelledby="delete-group-heading">
+ <form>
+  <h2 id="delete-group-heading">删除分组</h2>
+  <label>要删除的分组<select name="source"></select></label>
+  <p data-summary></p>
+  <div data-group-options>
+   <label>组内卡片<select name="mode"><option value="move">移动到其他分组</option><option value="delete">连同卡片删除</option></select></label>
+   <label>目标分组<select name="target"></select></label>
+  </div>
+  <p role="status"></p>
+  <footer><button type="button" data-close>取消</button><button type="submit" class="delete-group-submit"></button></footer>
+ </form>
+</dialog>

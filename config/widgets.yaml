@@ -1,0 +1,17 @@
+- search:
+    provider: custom
+    url: https://www.google.com/search?q=
+    target: _blank
+    showSearchSuggestions: false
+- resources:
+    cpu: true
+    memory: true
+    disk: /
+    refresh: 15000
+- datetime:
+    locale: zh-CN
+    text_size: lg
+    format:
+      dateStyle: medium
+      timeStyle: short
+      timeZone: Asia/Shanghai

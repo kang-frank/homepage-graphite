@@ -1,0 +1,23 @@
+title: 导航
+language: zh-CN
+headerStyle: clean
+statusStyle: dot
+hideVersion: true
+color: slate
+theme: dark
+quicklaunch:
+  searchDescriptions: true
+  mobileButtonPosition: bottom-right
+layout:
+  AI 对话:
+    style: row
+    columns: 6
+  搜索与资讯:
+    style: row
+    columns: 6
+  开发与效率:
+    style: row
+    columns: 6
+  影音与社区:
+    style: row
+    columns: 6

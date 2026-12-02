@@ -1,0 +1,15 @@
+services:
+  homepage:
+    image: ghcr.io/gethomepage/homepage:v2.8.0
+    container_name: homepage-graphite
+    restart: unless-stopped
+    ports:
+      - "8090:3000"
+    environment:
+      # 按实际访问的域名或局域网 IP:端口 修改，多个用英文逗号分隔
+      HOMEPAGE_ALLOWED_HOSTS: "localhost:8090,127.0.0.1:8090"
+    volumes:
+      - ./config:/app/config
+      - ./icons:/app/public/icons
+      - ./nav-first:/app/nav-first
+      - ./nav-first/next-start.js:/app/node_modules/next/dist/server/lib/start-server.js
